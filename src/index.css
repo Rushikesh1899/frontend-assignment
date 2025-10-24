@@ -1,0 +1,11 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Prevent horizontal scroll issues */
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}

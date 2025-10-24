@@ -1,0 +1,115 @@
+
+
+.testimonial-section-container {
+    background-color: #000A1F;
+    color: #ffffff;
+    padding: 100px 20px;
+    position: relative; 
+    overflow: hidden; 
+    text-align: center;
+    min-height: 80vh;
+}
+
+.section-title {
+    font-size: 2.5em;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.3;
+}
+
+.hollow-bg-text {
+  position: absolute;
+  top: 4%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 6rem;             
+  font-weight: 900;
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.15);
+  opacity: 0.2;              
+  z-index: 0;                    
+  pointer-events: none;          
+  user-select: none;
+  text-transform: uppercase; 
+}
+.wavy-underline {
+    position: relative;     
+}
+
+.cards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.pagination-dots {
+    margin-top: 40px;
+}
+
+.dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: #55556a;
+    border-radius: 50%;
+    margin: 0 5px;
+    transition: background-color 0.3s;
+}
+
+.dot.active {
+    background-color: #7b68ee; 
+    width: 30px; 
+    border-radius: 5px;
+}
+
+.deco-icon {
+    position: absolute;
+    font-size: 3em;
+    opacity: 0.8;
+    z-index: 1;
+}
+
+.check-mark { top: 15%; left: 10%; }
+.bell { top: 45%; left: 8%; font-size: 2.5em; }
+.clock { bottom: 15%; left: 12%; }
+.youtube { top: 10%; right: 10%; }
+.avatar { top: 50%; right: 10%; }
+.speech-bubble { bottom: 10%; right: 15%; font-size: 2.5em; }
+
+.testimonial-section-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(#3a3a5a 1px, transparent 1px);
+    background-size: 20px 20px;
+    opacity: 0.2;
+    pointer-events: none;
+}
+.testimonial-card-flex {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  position: relative;
+}
+
+.bg-pattern {
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+}
+
+
+
+
+.cards-grid {
+  display: flex;
+  gap: 30px;
+  z-index: 10;
+}

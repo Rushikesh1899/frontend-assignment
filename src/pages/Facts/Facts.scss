@@ -1,0 +1,220 @@
+.achievement-section {
+  background-color: #000A1F;
+  color: #fff;
+  padding: 80px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.achievement-content {
+  flex: 1;
+  min-width: 350px;
+}
+.achievement-title-block {
+  position: relative;
+  margin-bottom: 50px;
+}
+
+.achievement-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.achievement-text {
+  color: #9ca3af;
+  line-height: 1.6;
+  max-width: 500px;
+  margin-bottom: 40px;
+}
+
+.achievement-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.achievement-card {
+  background-color: #1b1e33;
+  border-radius: 10px;
+  padding: 30px 20px;
+  text-align: center;
+  flex: 1;
+  
+  transform-origin: bottom center;
+  min-width: 180px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.achievement-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.achievement-card:hover {
+  background-color: #252a45;
+}
+
+.achievement-icon {
+  font-size: 2rem;
+  color: #c1c7ff;
+}
+
+.achievement-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.achievement-card p {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+.stats-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.stats-card {
+  background: #292738;
+  padding: 2rem 2.5rem;
+  width: 209px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transform: rotate(-4deg);
+  transition: transform 0.3s ease;
+
+  .stats-icon {
+    width: 50px;
+    margin-bottom: 1rem;
+    filter: brightness(0) invert(1);
+  }
+
+  .stats-count {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0.5rem 0;
+  }
+
+  .stats-title {
+    font-size: 0.7rem;
+    color: #b9c4d8;
+  }
+}
+.achievement-video {
+  flex: 0.4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-play-btn {
+  width: 90px;
+  height: 90px;
+  background-color: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #f97316;
+  font-size: 1.8rem;
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.video-play-btn:hover {
+  transform: scale(1.1);
+}
+
+.fact-bg-text {
+  position: absolute;
+  top: -60px;
+  left: -62px;
+  font-size: 120px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.05);
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+.pusedo-img-fact{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 1rem;
+}
+.pseudo-img {
+  display: block;
+  margin: 0;
+  width: 27%;
+}
+
+@media (max-width: 1024px) {
+  .stats-card {
+    width: 180px;
+    padding: 1.8rem;
+    transform: rotate(-3deg);
+
+    .stats-icon {
+      width: 45px;
+    }
+
+    .stats-count {
+      font-size: 1.8rem;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-container {
+    gap: 1.5rem;
+  }
+
+  .stats-card {
+    width: 45%;
+    padding: 1.5rem;
+    transform: rotate(-2deg);
+
+    .stats-icon {
+      width: 40px;
+    }
+
+    .stats-count {
+      font-size: 1.6rem;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .stats-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stats-card {
+    width: 80%;
+    padding: 1.2rem;
+    transform: rotate(-1deg);
+
+    .stats-icon {
+      width: 35px;
+    }
+
+    .stats-count {
+      font-size: 1.4rem;
+    }
+
+    .stats-title {
+      font-size: 0.75rem;
+    }
+  }
+}

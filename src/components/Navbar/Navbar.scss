@@ -1,0 +1,54 @@
+
+.navbar {
+  display: flex;
+  align-items: center; 
+  justify-content: center; 
+  padding: 2rem 6rem; 
+  position: absolute; 
+  width: 100%;
+  top: 0;
+  gap: 5rem;
+  z-index: 10;
+}
+
+.navbar-list {
+  display: flex;
+  gap: 2rem;
+  color: #ffffff;
+  font-weight: 500;
+  flex-wrap: wrap;
+}
+
+.navbar-text {
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+}
+
+.navbar-text:hover,
+.navbar-text.active {
+  text-decoration: underline;
+}
+
+.burger-menu {
+  display: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .navbar-list {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding: 1rem 0;
+  }
+
+  .navbar-list.show {
+    display: flex;
+  }
+
+  .burger-menu {
+    display: block;
+  }
+}

@@ -1,0 +1,122 @@
+.grid-img {
+    position: relative;
+    width: 100%;
+  height: auto; 
+}
+
+.grid-img .navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+.grid-img .grid-cloud {
+  position: absolute;
+  top: 6rem;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid-img .main-content {
+     position: absolute;
+    width: 100%;
+    top: 7rem;
+    left: 0rem;
+    display: flex;
+    // padding-left: 21rem;
+    justify-content: center;
+    gap: 1rem;
+    z-index: 100;
+}
+
+.main-text {
+    color: #FFFFFF;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+}
+
+.title .bulb img {
+  width: 4rem;
+  height: 4rem;
+  object-fit: contain;
+  vertical-align: middle;
+}
+
+.grid-img .home-footer{
+    position: absolute;
+    top: 20rem;
+    width: 100%;
+    z-index: 20;
+}
+.brand-partners-wrapper {
+  position: relative;
+  z-index: 100;
+}
+
+
+.grid-img .main-content > div:last-child {
+  position: relative;
+  z-index: 101;
+}
+
+.grid-img .main-content > div:last-child img {
+  width: 28vw;
+  max-width: 400px;
+  height: auto;
+  transition: all 0.3s ease-in-out;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .grid-img .main-content > div:last-child img {
+    max-width: 320px;
+    width: 35vw;
+  }
+  .title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0;
+}
+}
+
+@media (max-width: 768px) {
+  .grid-img .main-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    top: 6rem;
+    text-align: center;
+  }
+
+   .title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+  .grid-img .main-content > div:last-child img {
+    max-width: 250px;
+    width: 45vw;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-img .main-content > div:last-child img {
+    max-width: 180px;
+    width: 55vw;
+  }
+
+   .title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0;
+}
+}
